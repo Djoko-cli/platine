@@ -88,6 +88,9 @@ times; the other points are design advice drawn from them.
   needed the user's touch (once).
 - **Hypothesis:** promotion belongs to the session. Every new session asked for the touch again; keeping one session
   alive across listening sessions might keep the place.
+- **Established: tapping the card opens the app that owns the session,** from Control Center, the Lock Screen or the
+  Dynamic Island alike. Nothing in the framework's public interface (SDK 27.2) chooses another app: the extension
+  supplies content, playback state, commands and devices, and no URL, target app or tap action.
 
 ### 5. Devices on the card
 
@@ -205,6 +208,9 @@ seulement **observé** une ou quelques fois ; les autres points sont des conseil
   la carte a encore eu besoin du toucher de l'utilisateur (une fois).
 - **Hypothèse :** la promotion appartient à la session. Chaque nouvelle session a redemandé le toucher ; garder une même
   session d'une écoute à l'autre garderait peut-être la place.
+- **Établi : toucher la carte ouvre l'app propriétaire de la session,** depuis le Centre de contrôle, l'écran verrouillé
+  comme la Dynamic Island. Rien dans l'interface publique du framework (SDK 27.2) ne choisit une autre app : l'extension
+  fournit le contenu, l'état de lecture, les commandes et les appareils, et aucune URL, app cible ni action au toucher.
 
 ### 5. Les appareils de la carte
 
